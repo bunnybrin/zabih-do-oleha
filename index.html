@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8">
+<title>Забіг до Олега</title>
+<meta name="claude:search" content="Різдвяне запрошення в гості до Олега для Улі та Дениса у стилі бігового старту. У грі-ранері двоє бігунів перестрибують бар'єри з непорозуміннями й добігають до святкового будинку, де з вікна виглядають гості. Далі стартовий номер, траса вечора, правила та готова відповідь для чату. Червоне небо, сніг, ялинки.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Улю, Денисе, біжіть до Олега!">
+<meta property="og:description" content="Різдвяний забіг у гості. Є кілька бар'єрів, але ви ж у формі.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--red:#c4162f;--ink:#2b0a13;--snow:#fff6f1;--fir:#123c33;--butter:#ffd77a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--snow);color:var(--ink);font:17px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,b.n{font-family:Unbounded,"Arial Black",sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+h2{font-size:clamp(27px,4vw,44px);font-weight:800}
+h3{font-size:18px;font-weight:600;line-height:1.25}
+p{margin:0;max-width:60ch}
+button{font:700 17px Onest,system-ui,sans-serif;min-height:52px;padding:12px 26px;border:0;border-radius:99px;cursor:pointer;background:var(--butter);color:var(--ink)}
+button:hover{background:#ffe5a8}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.in{max-width:1180px;margin:auto}
+section{padding:clamp(48px,7vw,92px) max(5vw,18px)}
+#hero{position:relative;height:100vh;height:100svh;min-height:640px;max-height:940px;padding:0;overflow:hidden;background:var(--red);color:#fff;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+#hero canvas{position:absolute;inset:0;width:100%;height:100%}
+#copy{position:relative;padding:clamp(24px,5vh,56px) max(5vw,18px);display:grid;gap:18px;justify-items:start;max-width:1260px;margin:auto;transition:opacity .3s}
+#copy h1{max-width:13em}#copy p{max-width:40ch;font-size:18px}
+html,body{overscroll-behavior-x:none}button{-webkit-tap-highlight-color:#0000;touch-action:manipulation}#hero{-webkit-tap-highlight-color:#0000;-webkit-touch-callout:none}#hero.play{touch-action:none}
+.play #copy{opacity:0;visibility:hidden}
+#hud{position:absolute;inset:0 0 auto;padding:clamp(24px,5vh,48px) max(5vw,18px);text-align:center;display:none;pointer-events:none}
+.play #hud{display:block}
+#km{font-size:20px;display:block}
+#word{font-size:clamp(24px,7.2vw,68px);font-weight:800;display:block;margin-top:14px;min-height:1.1em;text-decoration-thickness:.12em}
+#word.off{text-decoration-line:line-through;text-decoration-color:var(--butter);opacity:.75}
+#say{margin:8px auto 0;font-weight:600;min-height:1.6em}
+#sorry .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(36px,6vw,80px);align-items:center}
+#sorry p{font-size:19px;margin-top:20px}
+.bib{position:relative;background:#fff;border-radius:14px;box-shadow:0 18px 0 -6px #f0c8c0,0 0 0 2px #eccfc8;transform:rotate(-2deg);overflow:hidden}
+.bib i{position:absolute;width:15px;height:15px;border-radius:50%;background:var(--snow);box-shadow:inset 0 2px 3px #0004,0 0 0 4px #d9dde0}
+.bib header{background:var(--red);color:#fff;text-align:center;padding:20px 40px;font:600 18px/1.3 Unbounded,sans-serif}
+.bib .n{display:block;text-align:center;font-size:clamp(64px,11vw,128px);font-weight:800;padding:18px 0 4px;line-height:1}
+.bib .who{text-align:center;font:600 clamp(20px,3vw,28px) Unbounded,sans-serif;margin:0 auto 18px}
+dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);margin:0;border-top:2px dashed #e3b9b1}
+dl div{padding:14px 12px 24px;text-align:center}dt{font-size:14px;color:#7a4650}dd{margin:0;font-weight:700;line-height:1.3}
+#track{background:var(--fir);color:#fff;padding-bottom:0}
+#track .lead{margin-top:16px;color:#d3e6de}
+#track ol{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:end}
+#track li{display:flex;flex-direction:column;gap:8px}
+#track li>*{padding-inline:14px}
+#track li p{font-size:16px;line-height:1.45;color:#d3e6de}
+#track li span{height:var(--h);background:var(--snow);margin-top:12px;padding:0}
+#track li.top span{background:var(--red)}
+#rules{background:var(--snow)}
+#rules ul{list-style:none;padding:0;margin:34px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px clamp(24px,4vw,52px)}
+#rules li{border-top:3px solid var(--ink);padding-top:16px}#rules li p{margin-top:8px}
+#go{background:var(--red);color:#fff}
+#go .in{display:grid;gap:22px;justify-items:start}
+#opts{display:flex;flex-wrap:wrap;gap:12px}
+#opts button{background:#0000;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+#opts button[aria-pressed=true]{background:#fff;color:var(--ink)}
+#msg{background:#fff;color:var(--ink);border-radius:20px 20px 20px 4px;padding:20px 24px;font-size:19px;user-select:all;-webkit-user-select:all}
+#go :focus-visible,#hero :focus-visible{outline-color:#fff}
+footer{background:#9f0f25;color:#fff;padding:26px max(5vw,18px)}footer p{margin:auto;max-width:1180px}
+@media(max-width:760px){#sorry .in,#rules ul{grid-template-columns:minmax(0,1fr)}
+#track{padding-bottom:52px}#track ol{grid-template-columns:minmax(0,1fr);gap:24px}#track li>*{padding:0}#track li span{height:12px;width:var(--w);border-radius:9px;margin-top:4px}
+dl{grid-template-columns:minmax(0,1fr);padding:8px 26px 44px}dl div{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:9px 0;text-align:left}dd{text-align:right}dt{font-size:15px}
+#sorry p{font-size:18px;margin-top:16px}.bib header{padding:18px 44px;font-size:16px}
+#rules ul{gap:22px}}
+@media(max-width:600px){#hero{min-height:600px}#copy{gap:14px}#copy p{font-size:17px}#copy button,#copyb,#opts,#opts button{width:100%}#opts{display:grid;gap:10px}#go .in{justify-items:stretch}}
+@media(max-height:500px) and (orientation:landscape){#hero{min-height:320px}#copy{padding-top:14px;gap:8px}#copy h1{font-size:26px;max-width:none}#copy p{font-size:15px;line-height:1.4;max-width:78ch}#copy button{min-height:44px;padding:8px 22px;width:auto}#hud{padding-top:12px}#km{font-size:16px}#word{font-size:36px;margin-top:4px}#say{margin-top:2px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<section id="hero"><canvas id="cv" role="img" aria-label="Уля і Денис біжать засніженою трасою до будинку Олега, Олег махає з дверей, у вікні Віктор, Настя і Настьона"></canvas>
+<div id="copy"><h1 id="ttl">Улю, Денисе, біжіть до Олега!</h1>
+<p id="sub">Запрошуємо вас у гості на Різдво. На трасі трохи бар'єрів, але ви ж у формі.</p>
+<button id="start">Стартуємо</button></div>
+<div id="hud"><b class="n" id="km">5,0 км</b><b class="n" id="word"></b><p id="say" aria-live="polite"></p></div></section>
+
+<section id="sorry"><div class="in"><div><h2>У нас вийшов фальстарт</h2>
+<p>Сталося непорозуміння, і нам через це прикро. Не хочемо тягнути його з собою в новий рік, як камінець у кросівку.</p>
+<p>Ви нам дорогі. Тому приходьте: обіймемось, поговоримо по-людськи й нормально посвяткуємо разом.</p></div>
+<div class="bib"><i style="left:14px;top:14px"></i><i style="right:14px;top:14px"></i><i style="left:14px;bottom:14px"></i><i style="right:14px;bottom:14px"></i>
+<header>Різдвяний забіг до Олега</header><b class="n">25/12</b><p class="who">Уля + Денис</p>
+<dl><div><dt>Фініш</dt><dd>В Олега вдома</dd></div><div><dt>Коли</dt><dd>На Різдво</dd></div><div><dt>Внесок</dt><dd>Ваша присутність</dd></div></dl></div></div></section>
+
+<section id="track"><div class="in"><h2>Траса вечора</h2><p class="lead">Найкрутіший підйом на самому початку. Далі суцільний спуск до столу.</p><ol id="ol"></ol></div></section>
+
+<section id="rules"><div class="in"><h2>Регламент</h2><ul>
+<li><h3>Темп розмовний</h3><p>Якщо можете говорити й жувати одночасно, ви в правильній пульсовій зоні.</p></li>
+<li><h3>Їжа йде в залік</h3><p>Усе з'їдене офіційно вважається вуглеводним завантаженням.</p></li>
+<li><h3>Треба вигуляти Гафі?</h3><p>Поважна причина прийти пізніше. Але не поважна, щоб не прийти.</p></li></ul></div></section>
+
+<section id="go"><div class="in"><h2>Ну що, ви на старті?</h2><p>Оберіть відповідь, скопіюйте й киньте нам у чат.</p>
+<div id="opts"></div><p id="msg"></p><button id="copyb">Скопіювати відповідь</button></div></section>
+<footer><p>Обіймаємо й чекаємо. Медалі не обіцяємо, а от добавку точно.</p></footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+$('ol').innerHTML=[['Старт','Кросівки зашнуровані, двері зачинені, відмовки та Гафі лишились удома.',50],['Перші п\'ять хвилин','Трохи незручно всім. Це і є той самий підйом.',190],['Обійми','Тут відпускає. Пульс повертається в норму.',130],['Пункт харчування','Стіл. Зупинятись можна, пробігати повз не можна.',85],['Фініш','Чай, розмови й ніякого ліміту часу.',35]]
+.map(([a,b,h],i)=>`<li class="${i==1?'top':''}" style="--h:${h}px;--w:${h/1.9}%"><h3>${a}</h3><p>${b}</p><span></span></li>`).join('');
+const O=[['Біжимо обоє','Біжимо! Уля і Денис на старті, ставте чайник. Непорозуміння лишаємо за фінішем.'],['Спершу Гафі','Будемо! Тільки спершу вигулюємо Гафі, тож прийдемо голодні й трохи злі.'],['Потрібна розминка','Дякуємо за запрошення! Давайте спершу зідзвонимось і поговоримо, а тоді вже до столу.']];
+$('opts').innerHTML=O.map((o,i)=>`<button id="o${i}">${o[0]}</button>`).join('');
+const pick=k=>{O.forEach((o,i)=>$('o'+i).setAttribute('aria-pressed',i==k));$('msg').textContent=O[k][1];$('copyb').textContent='Скопіювати відповідь'};
+O.forEach((o,i)=>$('o'+i).onclick=()=>pick(i));pick(0);
+$('copyb').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').textContent);$('copyb').textContent='Скопійовано, кидайте в чат'}catch{getSelection().selectAllChildren($('msg'));$('copyb').textContent='Текст виділено, скопіюйте вручну'}};
+
+// ---- гра ----
+const cv=$('cv'),c=cv.getContext('2d'),hero=$('hero'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const L=['непорозуміння','мовчанка','образа','«та все ок»','голод','незручно писати','роздратованість','болото надворі'];
+const OK=['Чисто!','Є!','Оце техніка!','Легко!'],BAD=['Перечепились. Буває, біжимо далі','Зачепили. Нічого, встали'];
+let W,H,R,G,fx,hx,hs,D=9000,V=300,dist=9000,mode='idle',t=0,ph=0,jump=-9,trip=-9,obs=[],hit=0,seen=0,rew=0;
+const size=()=>{const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0);
+R=Math.max(84,Math.min(150,H*.18,W*(W>600?.24:.285)));G=H*(W>600?.86:.83);hs=Math.min(R*1.4,W*.56/2.2);fx=W*(W>1000?.36:W>600?.3:.33);hx=W-hs*2.18-(W>1000?W*.02:0)};
+const poly=(p,f)=>{c.fillStyle=f;c.beginPath();p.forEach((q,i)=>i?c.lineTo(...q):c.moveTo(...q));c.closePath();c.fill()};
+const box=(x,y,w,h,f,r=0)=>{c.fillStyle=f;c.beginPath();c.roundRect(x,y,w,h,r);c.fill()};
+const disc=(x,y,r,f)=>{c.fillStyle=f;c.beginPath();c.arc(x,y,r,0,7);c.fill()};
+const line=(p,w,s)=>{c.strokeStyle=s;c.lineWidth=w;c.lineCap=c.lineJoin='round';c.beginPath();p.forEach((q,i)=>i?c.lineTo(...q):c.moveTo(...q));c.stroke()};
+const text=(s,x,y,z,f)=>{c.font=`700 ${z}px Onest,sans-serif`;c.fillStyle=f;c.textAlign='center';c.textBaseline='middle';c.fillText(s,x,y)};
+const mod=(a,b)=>((a%b)+b)%b,rnd=i=>mod(Math.sin(i*127.1)*43758.5,1);
+const fir=(x,y,h,f,s,snow)=>{box(x-h*.03,y-h*.12,h*.06,h*.14,s);
+ for(let i=0;i<3;i++){const b=y-h*(.08+i*.25),w=h*(.3-i*.07),a=b-h*.42;
+ c.fillStyle=f;c.beginPath();c.moveTo(x,a);c.quadraticCurveTo(x-w*.3,b-h*.1,x-w,b);c.quadraticCurveTo(x,b+h*.06,x+w,b);c.quadraticCurveTo(x+w*.3,b-h*.1,x,a);c.fill();
+ c.fillStyle=s;c.beginPath();c.moveTo(x,a);c.quadraticCurveTo(x+w*.05,b-h*.1,x+w*.1,b+h*.03);c.quadraticCurveTo(x+w*.6,b+h*.02,x+w,b);c.quadraticCurveTo(x+w*.3,b-h*.1,x,a);c.fill();
+ if(snow){c.fillStyle='#fff6f1';c.beginPath();c.moveTo(x,a);c.quadraticCurveTo(x-w*.2,a+h*.17,x-w*.52,a+h*.27);c.quadraticCurveTo(x-w*.1,a+h*.2,x+w*.08,a+h*.17);c.fill()}}};
+const hills=(k,y,amp,f,o)=>{c.fillStyle=f;c.beginPath();c.moveTo(0,H);for(let x=0;x<=W+20;x+=20){const u=x+o*k;c.lineTo(x,y-amp*(Math.sin(u*.0042)+.5*Math.sin(u*.0093+2)))}c.lineTo(W+20,H);c.fill()};
+const row=(k,gap,y,h,f,s,snow,o)=>{const off=o*k,n=Math.floor(off/gap);for(let i=n-1;i<n+W/gap+2;i++){const q=rnd(i+k*99);fir(i*gap-off+q*gap*.5,y+q*8,h*(.7+q*.5),f,s,snow)}};
+const runner=(x,y,p,shirt,dark,hat,num,name,wob)=>{const u=R/100;c.save();
+ c.fillStyle='#dba9a5';c.beginPath();c.ellipse(x+6*u,G+4*u,30*u*(1-Math.min(.5,(G-y)/R*.5)),5*u,0,0,7);c.fill();
+ c.translate(x,y-Math.abs(Math.sin(p))*5*u);c.rotate(wob);c.scale(u,u);
+ const leg=(a,col)=>{const th=Math.sin(a)*.85+.12,kn=th-.35-Math.max(0,Math.cos(a+.5))*1.25;const k=[Math.sin(th)*24,-46+Math.cos(th)*24],f=[k[0]+Math.sin(kn)*23,k[1]+Math.cos(kn)*23];
+  line([[0,-46],k,f],9,col);line([f,[f[0]+9*Math.cos(kn*.6),f[1]-9*Math.sin(kn*.6)]],8,'#ffd77a')};
+ const arm=(a,col)=>{const s=Math.sin(a)*.95,e=[5+Math.sin(s)*17,-73+Math.cos(s)*17];const h=[e[0]+Math.sin(s+1.5)*15,e[1]+Math.cos(s+1.5)*15];line([[5,-73],e,h],7.5,col);disc(h[0],h[1],4.5,'#fff6f1')};
+ arm(p,dark);leg(p+Math.PI,'#1b0710');
+ line([[0,-48],[5,-72]],21,shirt);leg(p,'#3a1420');
+ c.save();c.translate(4,-60);c.rotate(.15);box(-10,-10,20,17,'#fff',2);text(num,0,-1.5,12,'#2b0a13');c.restore();
+ const w=Math.sin(t*9+x)*4;line([[6,-80],[-10,-81+w*.5],[-26,-78+w]],6,hat);
+ disc(10,-91,11,'#f6c4a3');c.fillStyle=hat;c.beginPath();c.arc(9.5,-93,12,Math.PI*.98,Math.PI*2.02);c.fill();box(-3.5,-96,26,5.5,'#fff',3);disc(5,-107,5,'#fff');
+ disc(16,-88.5,1.5,'#2b0a13');line([[11.5,-85],[14,-83],[18,-84.8]],1.6,'#2b0a13');
+ arm(p+Math.PI,shirt);c.restore();
+ const z=Math.max(14,15*u);c.font=`700 ${z}px Onest,sans-serif`;const nw=c.measureText(name).width+14;box(x+4*u-nw/2,y-126*u-z*.75,nw,z*1.5,'#fff',z);text(name,x+4*u,y-126*u+1,z,'#2b0a13')};
+const FR=[['Віктор','#2e7f66','#4a2616','#c4162f'],['Настя','#c4162f','#7a3b1d','#5b1220'],['Настьона','#8d1c33','#2b0a13','#c4162f']];
+const house=x=>{const u=hs/100;c.save();c.translate(x,G);c.scale(u,u);
+ if(!still)for(let i=0;i<4;i++){const q=mod(t*.22+i/4,1);disc(158+q*18+Math.sin(q*6+i)*3,-150-q*42,4+q*9,`rgba(255,246,241,${.55*(1-q)})`)}
+ box(150,-154,15,40,'#5b1220');box(147,-158,21,7,'#fff6f1',3);
+ box(16,-82,184,84,'#7c1a2b');for(let i=1;i<6;i++)box(16,-82+i*14,184,1.6,'#5b1220');box(188,-82,12,84,'#0002');
+ poly([[4,-76],[108,-148],[212,-76]],'#5b1220');poly([[34,-82],[108,-134],[182,-82]],'#8f2236');
+ c.fillStyle='#fff6f1';c.beginPath();c.moveTo(-2,-74);c.lineTo(108,-156);c.lineTo(218,-74);c.quadraticCurveTo(210,-64,203,-74);c.lineTo(108,-141);c.lineTo(13,-74);c.quadraticCurveTo(6,-64,-2,-74);c.fill();
+ disc(108,-106,10,'#fff6f1');disc(108,-106,7.5,'#ffd77a');
+ box(83,-67,108,37,'#fff6f1',2);c.save();c.beginPath();c.rect(85,-65,104,33);c.clip();box(85,-65,104,33,'#ffd77a');
+ FR.forEach(([,shirt,hair,hat],i)=>{const x=102.5+i*34.5,y=-46+(still?0:Math.sin(t*3+i*2)*1.2);
+  if(i)disc(x,y-1,9.6,hair);if(i==2){line([[x-9,y],[x-10,y+11]],4.5,hair);line([[x+9,y],[x+10,y+11]],4.5,hair)}
+  box(x-11,y+8,22,20,shirt,7);box(x-3,y+4,6,7,'#eab08c',2);disc(x,y,8,'#f6c4a3');
+  c.fillStyle=hair;c.beginPath();c.arc(x,y-1,8.6,Math.PI,0);c.quadraticCurveTo(x,y-7,x-8.6,y-1);c.fill();
+  if(i==0){poly([[x-6,y-7],[x,y-19],[x+6,y-7]],hat);disc(x,y-18,2,'#fff')}
+  if(i==1){for(const d of [-1,1])line([[x+d*4,y-8],[x+d*7,y-15],[x+d*11,y-16]],1.8,hat),line([[x+d*6,y-12],[x+d*4,y-16]],1.8,hat)}
+  if(i==2){line([[x-8,y-5],[x,y-9],[x+8,y-5]],2.4,hat);disc(x+6,y-8,2.6,hat)}
+  disc(x-3,y+.5,1.1,'#2b0a13');disc(x+3,y+.5,1.1,'#2b0a13');line([[x-2.6,y+3.8],[x,y+5],[x+2.6,y+3.8]],1.2,'#2b0a13')});
+ c.restore();box(118.5,-65,2,33,'#fff6f1');box(153.5,-65,2,33,'#fff6f1');box(80,-32,114,5,'#fff6f1',3);
+ poly([[40,0],[74,0],[60,12],[2,12]],'#ffe3a6');box(38,-62,38,62,'#fff6f1',2);box(41,-59,32,59,'#ffd77a');
+ // Олег
+ const a=still?-.5:Math.sin(t*6)*.35-.4;line([[53,-14],[53,0]],5,'#2b0a13');line([[61,-14],[61,0]],5,'#2b0a13');line([[57,-28],[57,-17]],17,'#123c33');box(51,-29,12,17,'#fff6f1',2);
+ line([[64,-31],[69,-22],[64,-16]],4.5,'#123c33');const e=[43,-36],h=[43+Math.sin(a)*12,-36-Math.cos(a)*12];line([[50,-31],e,h],4.5,'#123c33');disc(h[0],h[1],3.2,'#f6c4a3');
+ disc(57,-43,7.5,'#f6c4a3');c.fillStyle='#c4162f';c.beginPath();c.moveTo(49,-46);c.quadraticCurveTo(55,-60,67,-51);c.lineTo(65,-46);c.fill();box(48,-48,18,3.6,'#fff',2);disc(67,-50,2.6,'#fff');disc(54,-43,1,'#2b0a13');disc(59,-43,1,'#2b0a13');line([[54,-39.5],[56.5,-38.5],[59,-39.5]],1.2,'#2b0a13');
+ c.restore();
+ // вивіска
+ text('Олег',x+57*u,G-68.5*u+0,Math.max(13,9*u),'#fff');
+ FR.forEach(([n],i)=>text(n,x+(102.5+i*34.5)*u,G-(u<1.7?(i==1?7:20):15)*u,13+(u>1.9?1:0),'#fff'));
+ const cols=['#ffd77a','#fff','#4fb08f'];for(let i=0;i<15;i++){const q=i/14;disc(x+(13+q*190)*u,G-(74-Math.sin(q*Math.PI*4)**2*-5)*u,2.2*u,cols[(i+(still?0:Math.floor(t*2)))%3])}};
+const fs=()=>W>700?21:17;
+const hurdle=o=>{const x=fx+o.d-dist;if(x<-150||x>W+150)return;const h=R*.46,bh=fs()+14;c.save();c.translate(x,G);if(o.h){o.a=Math.min(1.35,(o.a||0)+.09);c.rotate(o.a)}
+ const w=o.w;line([[-w/2+8,0],[-w/2+8,-h+8]],5,'#7a4650');line([[w/2-8,0],[w/2-8,-h+8]],5,'#7a4650');line([[-w/2+2,0],[-w/2+18,0]],5,'#7a4650');line([[w/2-18,0],[w/2-2,0]],5,'#7a4650');
+ box(-w/2,-h,w,bh,'#fff',4);box(-w/2,-h,8,bh,'#c4162f',3);box(w/2-8,-h,8,bh,'#c4162f',3);text(o.s,0,-h+bh/2+1,fs(),'#2b0a13');c.restore()};
+const T=1.05,air=s=>{const q=(t-s)/T;return q>0&&q<1?4*q*(1-q)*R*1.02:0};
+const draw=()=>{let g=c.createLinearGradient(0,0,0,G);g.addColorStop(0,'#ad1029');g.addColorStop(.55,'#d42a3c');g.addColorStop(1,'#ff8a70');c.fillStyle=g;c.fillRect(0,0,W,H);
+ const sr=Math.min(W*.3,H*.24);g=c.createLinearGradient(0,G-sr*2.2,0,G);g.addColorStop(0,'#ffe9cf');g.addColorStop(1,'#ffb08f');disc(W*.6,G-sr*.95,sr,g);
+ hills(.06,G-R*.75,R*.22,'#e8606080',dist);hills(.12,G-R*.42,R*.2,'#c8374d',dist);
+ row(.2,R*.62,G-R*.18,R*1.15,'#8d1c33','#741428',0,dist);
+ hills(.35,G-R*.12,R*.08,'#f8cfc6',dist);row(.45,R*1.9,G-R*.02,R*1.75,'#1a5144','#123c33',1,dist);
+ g=c.createLinearGradient(0,G-20,0,H);g.addColorStop(0,'#fff6f1');g.addColorStop(1,'#fbdcd4');c.fillStyle=g;c.fillRect(0,G-R*.1,W,H);
+ for(let i=0;i<W/90+2;i++){const x=mod(i*90-dist,W+180)-90;box(x,G+R*.2+(i%3)*9,34,4,'#f3c3bb',3)}
+ const X=hx+D-dist;if(X<W+80)house(X);
+ obs.forEach(hurdle);
+ const wob=t-trip<.6?Math.sin((t-trip)*21)*.3*(1-(t-trip)/.6):0,gap=R*.8,lag=gap/V;
+ const y1=air(jump),y2=air(jump+lag);
+ runner(fx-gap,G-y2,y2?1.2:ph+1.4,'#4fb08f','#2e7f66','#123c33','12','Денис',wob*.7);runner(fx,G-y1,y1?1.2:ph,'#ffd77a','#d9a63d','#c4162f','25','Уля',wob);
+ for(let i=0;i<60;i++){const q=rnd(i),s=1+q*2.4;disc(mod(rnd(i+70)*W-dist*.3*q+Math.sin(t+i)*12,W),mod(rnd(i+200)*H+t*(22+q*40),H),s,'#fffc')}};
+const say=s=>{$('say').textContent=s};
+const word=()=>{const o=obs.find(o=>dist<o.d+o.w/2+V*.7),e=$('word');if(!o){e.textContent='До столу!';e.className='n';return}if(e.textContent!=o.s)e.textContent=o.s;e.className=dist>o.d+o.w*.36||o.h?'n off':'n'};
+const start=()=>{if(mode=='run'||mode=='rew')return;V=Math.max(215,Math.min(340,W*.3));D=V*28.5;dist=D;rew=0;hit=seen=0;jump=trip=-9;
+ obs=[];mode='rew';hero.classList.add('play');$('km').textContent='5,0 км';$('word').textContent='';say(matchMedia('(pointer:coarse)').matches?'Тапайте по екрану, щоб стрибати':'Клікайте або тисніть пробіл, щоб стрибати');hero.scrollIntoView({block:'start'})};
+const end=()=>{mode='done';hero.classList.remove('play');obs=[];const n=L.length-hit;$('ttl').textContent='Фініш! Олег уже чекає';
+ $('sub').textContent=n==L.length?`Усі ${n} бар'єрів позаду, жодного не зачепили. Позаду лишились: ${L.join(', ')}.`:`Взято чисто ${n} з ${L.length}. Решту приберемо разом за столом. Позаду лишились: ${L.join(', ')}.`;$('start').textContent='Ще раз'};
+let want=0;const hop=()=>{if(mode=='run'){if(t-jump>T)jump=t;else want=t}};
+$('start').onclick=e=>{e.currentTarget.blur();start()};
+hero.addEventListener('pointerdown',hop);
+addEventListener('keydown',e=>{if(mode=='run'&&(e.code=='Space'||e.code=='ArrowUp')){e.preventDefault();if(!e.repeat)hop()}});
+let last=0;const tick=now=>{const dt=Math.min(.034,(now-last)/1e3||0);last=now;const act=mode=='run'||mode=='rew';if(!still||act){t+=dt;ph+=dt*(mode=='run'?11.5:mode=='rew'?-20:8)}
+ if(mode=='rew'){rew=Math.min(1,rew+dt/1.3);dist=D*(1-rew*rew*(3-2*rew));if(rew==1){dist=0;mode='run';obs=L.map((s,i)=>({s,d:V*(3+i*3.2),w:(c.font=`700 ${fs()}px Onest,sans-serif`,c.measureText(s).width)+34}))}}
+ if(mode=='run'){dist+=V*dt;if(want&&t-want<.16&&t-jump>T){jump=t;want=0}
+  for(const o of obs){const x=o.d-dist;if(!o.h&&!o.p){if(Math.abs(x)<o.w*.36&&air(jump)<R*.3){o.h=1;hit++;trip=t;say(BAD[hit%2])}else if(x<-o.w/2){o.p=1;say(OK[seen++%4])}}}
+  word();$('km').textContent=(Math.max(0,1-dist/D)*5).toFixed(1).replace('.',',')+' км';if(dist>=D){dist=D;end()}}
+ draw();requestAnimationFrame(tick)};
+size();dist=D;const ro=new ResizeObserver(size);ro.observe(hero);requestAnimationFrame(tick);
+}</script></body></html>
